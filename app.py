@@ -10,7 +10,7 @@ import streamlit as st
 
 from sim import Config, MATCHUPS, assess, equilibrium, load_research, simulate, summarize
 
-st.set_page_config(page_title="NEURO//BREACH", page_icon="▦", layout="wide")
+st.set_page_config(page_title="NEUROBREACH", page_icon="▦", layout="wide")
 
 st.markdown("""
 <style>
