@@ -60,7 +60,7 @@ div[data-testid="stExpander"] { background:white; border-color:var(--line); }
 </style>
 """, unsafe_allow_html=True)
 
-STAGES = ("MISSION", "CONFIGURE", "EXPERIMENT", "RESULTS")
+STAGES = ("Divya", "CONFIGURE", "EXPERIMENT", "RESULTS")
 NAMES = ("Low", "Medium", "High")
 COLORS = ("#536DFE", "#7966C9")
 INK, MUTED, CORAL = "#171923", "#515867", "#EF6A72"
